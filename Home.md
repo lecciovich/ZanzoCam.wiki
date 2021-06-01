@@ -1,32 +1,33 @@
-ZANZOCAM e' un software per webcam remote pensato per Raspberry Pi. Scatta foto a intervalli regolabili e le carica su un server o su una cartella FTP specificata dall'utente.
+ZANZOCAM is a remote webcam software designed for Raspberry Pi. It snaps pictures on settable time intervals and uploads them on a server or on a FTP folder specified by user.
 
-E' pensato per funzionare in ambienti di difficile accesso.
+It's designed to work on hardly-reachable environment.
 
-### Richiede:
-- Un server con IP pubblico o dominio dove caricare le foto e i logs di esecuzione (HTTP con PHP5+ o FTP)
-- Un Rapsberry Pi connesso a Internet.
+### Required:
+- **Server** with public IP o domain where system can upload photos and log execution (HTTP and PHP5+ or FTP)
+- **Rapsberry Pi** with Internet connection
 
-### NON richiede:
-- IP pubblico/statico per il Raspberry Pi
+### NOT Required:
+- Raspberry Pi's public/static IP address
 - VPN
-- Server "attivo" (una cartella FTP e' sufficiente)
+- "Active" Server (it's sufficient an FTP folder)
 
-### Supporta:
-- Semplici modifiche alla foto (aggiunta testo e/o loghi, aggiunta data e ora)
-- Connessione Ethernet o WiFi o 3G
-- Qualunque scheda che supporta Raspberry Pi OS e webcam compatibile con `picamera`.
-- Intervalli orari configurabili via cron
+### Supported features:
+- Easy photo modifications (Logo and/or text adding, date and time add)
+- Ethernet or WiFi or 3G connection
+- Every board supporting Raspberry Pi OS 
+- Every webcam compatible with `picamera`.
+- Configurable time intervals through cron
 
-### NON supporta:
+### NON supported:
 - Video
-- Accesso diretto (la configurazione remota e' possibile, ma asincrona)
-- Strategie di upload diverse da HTTP o FTP (niente Dropbox o Google Drive).
+- Direct access (remote configuration is possible, but asynchronously)
+- Different Upload Strategies from HTTP and FTP (i.e. Dropbox or Google Drive not supported).
 
-### Altre features FUTURE (NON IMPLEMENTATE!)
+### Other features for the FUTURE (NOT YET IMPLEMENTED!)
 
-- Non scattare di notte
-- Upload "differenziale" per ridurre all'osso la quantita' di dati in upload (richiedera' un server attivo o comunque post-processing)
-- Pannello di controllo con statistiche varie estratte dai log
-- Sistema per inviare notifiche o mail in caso di problemi
-- Controllo diretto tramite SMS per la versione 3G
-- Supporto altri metodi di upload (Drive, Dropbox)
+- No night snapping
+- "Differential" Upload to reduce as much as we can data size to be uploaded (it will require an active server or anyway post-processing)
+- Control Panel with some statistics from logs
+- A notification system or warning mail in case problems occur.
+- Direct Control by SMS for 3G deployment.
+- Other upload methods support (i.e. Drive, Dropbox)
