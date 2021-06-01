@@ -22,7 +22,6 @@ TODO
 2. Unzip the image through `tar -zxvf zanzocam.tar.gz`. You should obtain a folder containing `zanzocam.img` file.
 3. Burn image on SD Card. You can do it through any dedicated software or through terminal `dd if=zanzocam.img of=/dev/sdX bs=4M status=progress oflag=sync`, substituting `/dev/sdX` with device name to overwrite (the one WITHOUT NUMBER AT THE END) and using `sudo`.
 4. Insert SD card in Raspberry Pi and wait a minute.
-### loop
 5. After a while a wifi net called `zanzocam-setup` will be present. Connect a device with a browser to this net.
 6. Open browser on page `http://10.0.0.5`
 7. On opened web page, insert your wifi data and your server data on which you charged the configuration file.
@@ -30,6 +29,6 @@ TODO
 8. Click on "Configura". If network does not disappear in some minutes reboot Rasperry board. non scompare dopo qualche minuto, riavviare il Raspberry.
 9. Connect to network in which Raspberry is connected.
 10. Search Raspberry IP. You can find it through terminal by using `nmap -p 22 192.168.1.0/24`. Pay attention to IP third number: it can vary depending on related network (that is instead of 192.168.**1** it can be 192.168.**2** or 192.168.**0** etc...)
-    - If, after 5-10 minutes, is not found, make sure that Raspberry did not generate `zanzocam-setup` network again. In that case, it means that WiFi data are wrong and it wasn't able to connect. Repeat Point [Point 5](#loop) .
-11. Una volta trovato l'IP del Raspberry, aprire con il browser la pagina `http://IP-DEL-RASPBERRY` (sostituisci con l'IP del Raspberry)
-12. Cliccare su Scatta per scattare una foto di prova. Se tutto va bene, il server ricevera' la prima foto e i primi log, e da quel momento in poi il sistema procedera' in maniera autonoma. Da qui in avanti l'unico modo per configurare il Raspberry e' modificando il file di configurazione presente sul server.
+    - If, after 5-10 minutes, is not found, make sure that Raspberry did not generate `zanzocam-setup` network again. In that case, it means that WiFi data are wrong and it wasn't able to connect. Repeat Point 5.
+11. Once you've found Raspberry's IP, open on browser the page `http://IP-DEL-RASPBERRY` (sobstiute uppercase with Raspberry IP)
+12. Click on "Scatta" to snap a PoC picture. If everything works, server will receive the first foto and the first log, from that moment on system will evolve autonomously. From this moment on the only way to configure Raspberry is by modifying configuration file present on the server.
