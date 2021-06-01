@@ -8,23 +8,23 @@ The server can be configured to work through HTTP or FTP. Choose only one modali
 
 WARNING: This configuration requires PHP5+.
 
-1. Copiare il contenuto della cartella `remote-server` nella posizione dove si vuole che le foto vengano caricare.
-2. Navigare alla URL dove e' stato caricato il contenuto della cartella. Il file dovrebbe ritornare il contenuto del file di configurazione in formato JSON.
-3. Navigare alla URL dove e' stato caricato il contenuto della cartella e aggiungere `/configurazione.html`. Dovrebbe aprirsi l'interfaccia di configurazione di ZANZOCAM.
-    - Questa interfaccia e' solo cosmetica: il file di configurazione e' in formato testo puo' essere modificato a mano, purche' contenga sempre e solo JSON valido. Se cio' non accade, la webcam rifiutera' il nuovo file di configurazione e continuera' a usare quella vecchio finche' non riuscira' a scaricare in file valido dal server. Il rifiuto del file di configurazione e' reso evidente nei log, quindi controllarli sempre in caso di problemi
+1. Copy `remote-server` folder content in the path you want to use for photo storing.
+2. Navigate to URL where was stored folder content. It should return a JSON file describing configuration file content.
+3. Navigate to URL where was stored folder content and add `/configurazione.html`. ZANZOCAM configuration interface should have now been opened.
+    - This is only a fancy interface: the configuration file is in text format thus can be modified directly, but it must always contain only valid JSON. If this does not hold, the webcam will refuse new configuration file and will continue in old configuration file usage until it won't succed in valid file download from server. Config file refuse is checkable from logs. If there are problems related please check them.
 
-### Modalita' FTP
+### FTP Modality
 TODO
 
 ## Raspberry
 
-1. Scaricare l'immagine `zanzocam.tar.gz`
-2. Decomprimere l'immagine con `tar -zxvf zanzocam.tar.gz`. Dovrebbe contenere un file chiamato `zanzocam.img`
-3. Formattare l'immagine su una schedina SD. Si puo' fare con qualunque software dedicato oppure da terminale con `dd if=zanzocam.img of=/dev/sdX bs=4M status=progress oflag=sync`, sostituendo `/dev/sdX` con il nome del dispositivo da sovrascrivere (quello SENZA NUMERO ALLA FINE) e usando `sudo`.
-4. Inserire la SD nel Raspberry Pi e aspettare qualche minuto.
-5. A un certo punto si attiva una rete WiFi chiamata `zanzocam-setup`. Connettere un dispisitivo con un browser a questa rete.
-6. Aprire con il browser la pagina `http://10.0.0.5`
-7. Sulla pagina web che si apre, inserire i dati del tuo WiFi e i dati del server su cui hai caricato il file di configurazione.
+1. Download `zanzocam.tar.gz` image.
+2. Unzip the image through `tar -zxvf zanzocam.tar.gz`. You should obtain a folder containing `zanzocam.img` file.
+3. Burn image on SD Card. You can do it through any dedicated software or through terminal `dd if=zanzocam.img of=/dev/sdX bs=4M status=progress oflag=sync`, substituting `/dev/sdX` with device name to overwrite (the one WITHOUT NUMBER AT THE END) and using `sudo`.
+4. Insert SD card in Raspberry Pi and wait a minute.
+5. After a while a wifi net called `zanzocam-setup` will be present. Connect a device with a browser to this net.
+6. Open browser on page `http://10.0.0.5`
+7. On opened web page, insert your wifi data and your server data on which you charged the configuration file.
     - Assicurarsi che il file di configurazione sia accessibile e inserire username e password nei rispettivi campi se necessari.
 8. Cliccare su Configura. Se la rete non scompare dopo qualche minuto, riavviare il Raspberry.
 9. Collegarsi alla rete dove dovrebbe collegarsi il Raspberry.
