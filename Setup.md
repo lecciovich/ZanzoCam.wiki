@@ -29,6 +29,6 @@ TODO
 8. Click on "Configura". If network does not disappear in some minutes reboot Rasperry board. non scompare dopo qualche minuto, riavviare il Raspberry.
 9. Connect to network in which Raspberry is connected.
 10. Search Raspberry IP. You can find it through terminal by using `nmap -p 22 192.168.1.0/24`. Pay attention to IP third number: it can vary depending on related network (that is instead of 192.168.**1** it can be 192.168.**2** or 192.168.**0** etc...)
-    - If, after 5-10 minutes, is not found, make sure that Raspberry did not generate `zanzocam-setup` network again. In that case, it means that WiFi data are wrong and it wasn't able to connect. Repeat Point [Point 5](# Setup ZANZOCAM) .
+    - If, after 5-10 minutes, is not found, make sure that Raspberry did not generate `zanzocam-setup` network again. In that case, it means that WiFi data are wrong and it wasn't able to connect. Repeat Point [Point 5](#setup-zanzocam) .
 11. Una volta trovato l'IP del Raspberry, aprire con il browser la pagina `http://IP-DEL-RASPBERRY` (sostituisci con l'IP del Raspberry)
 12. Cliccare su Scatta per scattare una foto di prova. Se tutto va bene, il server ricevera' la prima foto e i primi log, e da quel momento in poi il sistema procedera' in maniera autonoma. Da qui in avanti l'unico modo per configurare il Raspberry e' modificando il file di configurazione presente sul server.
